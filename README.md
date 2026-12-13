@@ -78,6 +78,7 @@ Siempre estoy interesado en compartir conocimientos, conectar con otros desarrol
 💼 LinkedIn: [Mi perfil profesional](https://www.linkedin.com/in/osvaldocorneli/)
 
 🌐 Portfolio: [Mi portfolio](https://osvaldocorneli.vercel.app/)
+
 Conéctate conmigo y exploremos juntos. 🚀
 
 
